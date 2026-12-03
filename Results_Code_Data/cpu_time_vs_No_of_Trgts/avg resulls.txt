@@ -1,0 +1,272 @@
+
+==================================================================================
+FAST3: AVERAGE CPU TIME VS NUMBER OF TARGETS
+==================================================================================
+Instances        : [1, 2, 3, 4, 5]
+Network size    : 125
+Grid dimensions : [2, 3, 4, 5, 6]
+Nominal targets : [4, 9, 16, 25, 36]
+Lmax            : 400
+Area            : 200 x 200
+Timing method   : time.process_time()
+GA population   : 40
+GA generations  : 80
+GA patience     : 20
+GA TE tolerance : 0.01
+==================================================================================
+
+##################################################################################
+[1/25] INSTANCE=1 | GRID=2x2 | NOMINAL TARGETS=4
+##################################################################################
+  Actual non-sink targets = 4
+  PECA-MST      CPU=2.2656s  TULS=0.1929053677
+  HPECA-MST     CPU=6.9531s  TULS=0.2082979386
+  TE-PECA-MST   CPU=10.6250s  TULS=0.2082979386
+  PECA-MST-GA   CPU=60.3750s  TULS=0.2082979386  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[2/25] INSTANCE=1 | GRID=3x3 | NOMINAL TARGETS=9
+##################################################################################
+  Actual non-sink targets = 9
+  PECA-MST      CPU=0.0469s  TULS=0.0006200469
+  HPECA-MST     CPU=2.9219s  TULS=0.0023484299
+  TE-PECA-MST   CPU=18.7500s  TULS=0.2076616522
+  PECA-MST-GA   CPU=86.3906s  TULS=0.2076616522  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[3/25] INSTANCE=1 | GRID=4x4 | NOMINAL TARGETS=16
+##################################################################################
+  Actual non-sink targets = 16
+  PECA-MST      CPU=1.3906s  TULS=0.0769901565
+  HPECA-MST     CPU=8.5000s  TULS=0.1604641704
+  TE-PECA-MST   CPU=49.6719s  TULS=0.1765017628
+  PECA-MST-GA   CPU=120.5469s  TULS=0.1765017628  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[4/25] INSTANCE=1 | GRID=5x5 | NOMINAL TARGETS=25
+##################################################################################
+  Actual non-sink targets = 24
+  PECA-MST      CPU=0.4531s  TULS=0.1209473266
+  HPECA-MST     CPU=5.6875s  TULS=0.1451464357
+  TE-PECA-MST   CPU=40.5312s  TULS=0.2089456404
+  PECA-MST-GA   CPU=80.1562s  TULS=0.2089456404  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[5/25] INSTANCE=1 | GRID=6x6 | NOMINAL TARGETS=36
+##################################################################################
+  Actual non-sink targets = 36
+  PECA-MST      CPU=0.1250s  TULS=0.0529304151
+  HPECA-MST     CPU=2.7031s  TULS=0.1451536683
+  TE-PECA-MST   CPU=63.0469s  TULS=0.2015827566
+  PECA-MST-GA   CPU=76.5781s  TULS=0.2015827566  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[6/25] INSTANCE=2 | GRID=2x2 | NOMINAL TARGETS=4
+##################################################################################
+  Actual non-sink targets = 4
+  PECA-MST      CPU=3.9219s  TULS=0.1935286566
+  HPECA-MST     CPU=10.2812s  TULS=0.1935286566
+  TE-PECA-MST   CPU=13.1719s  TULS=0.2096354943
+  PECA-MST-GA   CPU=64.1250s  TULS=0.2096354943  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[7/25] INSTANCE=2 | GRID=3x3 | NOMINAL TARGETS=9
+##################################################################################
+  Actual non-sink targets = 9
+  PECA-MST      CPU=1.9531s  TULS=0.1066408166
+  HPECA-MST     CPU=1.9688s  TULS=0.1066408166
+  TE-PECA-MST   CPU=22.5938s  TULS=0.1842573173
+  PECA-MST-GA   CPU=114.3594s  TULS=0.1842573173  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[8/25] INSTANCE=2 | GRID=4x4 | NOMINAL TARGETS=16
+##################################################################################
+  Actual non-sink targets = 16
+  PECA-MST      CPU=0.6562s  TULS=0.1037901119
+  HPECA-MST     CPU=5.1094s  TULS=0.1516933921
+  TE-PECA-MST   CPU=30.4688s  TULS=0.1836288449
+  PECA-MST-GA   CPU=77.8750s  TULS=0.1836288449  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[9/25] INSTANCE=2 | GRID=5x5 | NOMINAL TARGETS=25
+##################################################################################
+  Actual non-sink targets = 25
+  PECA-MST      CPU=0.7656s  TULS=0.0948486623
+  HPECA-MST     CPU=2.2344s  TULS=0.1423015946
+  TE-PECA-MST   CPU=43.0312s  TULS=0.1995969640
+  PECA-MST-GA   CPU=77.4219s  TULS=0.1995969640  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[10/25] INSTANCE=2 | GRID=6x6 | NOMINAL TARGETS=36
+##################################################################################
+  Actual non-sink targets = 36
+  PECA-MST      CPU=0.2188s  TULS=0.1185960545
+  HPECA-MST     CPU=5.7656s  TULS=0.1916698180
+  TE-PECA-MST   CPU=65.7188s  TULS=0.2418885221
+  PECA-MST-GA   CPU=80.7500s  TULS=0.2418885221  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[11/25] INSTANCE=3 | GRID=2x2 | NOMINAL TARGETS=4
+##################################################################################
+  Actual non-sink targets = 4
+  PECA-MST      CPU=2.3750s  TULS=0.1446709592
+  HPECA-MST     CPU=5.0938s  TULS=0.1929010217
+  TE-PECA-MST   CPU=10.4531s  TULS=0.1929010217
+  PECA-MST-GA   CPU=48.3906s  TULS=0.1929010217  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[12/25] INSTANCE=3 | GRID=3x3 | NOMINAL TARGETS=9
+##################################################################################
+  Actual non-sink targets = 9
+  PECA-MST      CPU=2.1875s  TULS=0.2015925444
+  HPECA-MST     CPU=5.7656s  TULS=0.2015925444
+  TE-PECA-MST   CPU=19.8125s  TULS=0.2257838732
+  PECA-MST-GA   CPU=88.6250s  TULS=0.2257838732  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[13/25] INSTANCE=3 | GRID=4x4 | NOMINAL TARGETS=16
+##################################################################################
+  Actual non-sink targets = 16
+  PECA-MST      CPU=0.9375s  TULS=0.1676272687
+  HPECA-MST     CPU=4.3750s  TULS=0.1854651371
+  TE-PECA-MST   CPU=33.4844s  TULS=0.2015520345
+  PECA-MST-GA   CPU=80.9219s  TULS=0.2015520345  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[14/25] INSTANCE=3 | GRID=5x5 | NOMINAL TARGETS=25
+##################################################################################
+  Actual non-sink targets = 25
+  PECA-MST      CPU=0.8750s  TULS=0.1423010435
+  HPECA-MST     CPU=9.4844s  TULS=0.1756276072
+  TE-PECA-MST   CPU=54.3125s  TULS=0.1897161363
+  PECA-MST-GA   CPU=98.1562s  TULS=0.1897161363  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[15/25] INSTANCE=3 | GRID=6x6 | NOMINAL TARGETS=36
+##################################################################################
+  Actual non-sink targets = 36
+  PECA-MST      CPU=0.6562s  TULS=0.1285992340
+  HPECA-MST     CPU=3.2812s  TULS=0.1596879770
+  TE-PECA-MST   CPU=74.6719s  TULS=0.2009429358
+  PECA-MST-GA   CPU=96.7812s  TULS=0.2009429358  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[16/25] INSTANCE=4 | GRID=2x2 | NOMINAL TARGETS=4
+##################################################################################
+  Actual non-sink targets = 4
+  PECA-MST      CPU=1.9062s  TULS=0.1222488761
+  HPECA-MST     CPU=4.0000s  TULS=0.1228507551
+  TE-PECA-MST   CPU=9.0938s  TULS=0.2062601028
+  PECA-MST-GA   CPU=42.4219s  TULS=0.2062601028  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[17/25] INSTANCE=4 | GRID=3x3 | NOMINAL TARGETS=9
+##################################################################################
+  Actual non-sink targets = 9
+  PECA-MST      CPU=1.3906s  TULS=0.1085893326
+  HPECA-MST     CPU=6.5781s  TULS=0.1690193541
+  TE-PECA-MST   CPU=16.8125s  TULS=0.2012135962
+  PECA-MST-GA   CPU=78.5625s  TULS=0.2012135962  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[18/25] INSTANCE=4 | GRID=4x4 | NOMINAL TARGETS=16
+##################################################################################
+  Actual non-sink targets = 16
+  PECA-MST      CPU=0.9531s  TULS=0.0031462714
+  HPECA-MST     CPU=2.4688s  TULS=0.0031462714
+  TE-PECA-MST   CPU=34.2031s  TULS=0.2055864465
+  PECA-MST-GA   CPU=101.6406s  TULS=0.2055864465  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[19/25] INSTANCE=4 | GRID=5x5 | NOMINAL TARGETS=25
+##################################################################################
+  Actual non-sink targets = 25
+  PECA-MST      CPU=1.1875s  TULS=0.1203627496
+  HPECA-MST     CPU=2.5625s  TULS=0.1203627496
+  TE-PECA-MST   CPU=39.8594s  TULS=0.1845564016
+  PECA-MST-GA   CPU=72.1719s  TULS=0.1845564016  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[20/25] INSTANCE=4 | GRID=6x6 | NOMINAL TARGETS=36
+##################################################################################
+  Actual non-sink targets = 36
+  PECA-MST      CPU=0.0625s  TULS=0.0008610918
+  HPECA-MST     CPU=10.0312s  TULS=0.1818831197
+  TE-PECA-MST   CPU=77.5625s  TULS=0.2134936236
+  PECA-MST-GA   CPU=94.3125s  TULS=0.2134936236  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[21/25] INSTANCE=5 | GRID=2x2 | NOMINAL TARGETS=4
+##################################################################################
+  Actual non-sink targets = 4
+  PECA-MST      CPU=2.3125s  TULS=0.1982728697
+  HPECA-MST     CPU=4.7344s  TULS=0.1982728697
+  TE-PECA-MST   CPU=9.6719s  TULS=0.2220731390
+  PECA-MST-GA   CPU=48.8281s  TULS=0.2220731390  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[22/25] INSTANCE=5 | GRID=3x3 | NOMINAL TARGETS=9
+##################################################################################
+  Actual non-sink targets = 9
+  PECA-MST      CPU=3.0156s  TULS=0.1773840502
+  HPECA-MST     CPU=5.1719s  TULS=0.1935290284
+  TE-PECA-MST   CPU=21.4844s  TULS=0.2096352827
+  PECA-MST-GA   CPU=108.8125s  TULS=0.2096352827  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[23/25] INSTANCE=5 | GRID=4x4 | NOMINAL TARGETS=16
+##################################################################################
+  Actual non-sink targets = 16
+  PECA-MST      CPU=1.5938s  TULS=0.1935474173
+  HPECA-MST     CPU=4.9375s  TULS=0.1935474173
+  TE-PECA-MST   CPU=30.3906s  TULS=0.2499989998
+  PECA-MST-GA   CPU=136.7344s  TULS=0.2499989998  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[24/25] INSTANCE=5 | GRID=5x5 | NOMINAL TARGETS=25
+##################################################################################
+  Actual non-sink targets = 25
+  PECA-MST      CPU=0.7031s  TULS=0.1197458481
+  HPECA-MST     CPU=9.1875s  TULS=0.1197458481
+  TE-PECA-MST   CPU=75.3906s  TULS=0.1277290311
+  PECA-MST-GA   CPU=114.8125s  TULS=0.1277289047  gens=1  stop=TE-PECA-MST reference reached
+
+##################################################################################
+[25/25] INSTANCE=5 | GRID=6x6 | NOMINAL TARGETS=36
+##################################################################################
+  Actual non-sink targets = 36
+  PECA-MST      CPU=0.3906s  TULS=0.0009579705
+  HPECA-MST     CPU=10.0625s  TULS=0.1676782108
+  TE-PECA-MST   CPU=107.9844s  TULS=0.2257610624
+  PECA-MST-GA   CPU=124.0625s  TULS=0.2257610624  gens=1  stop=TE-PECA-MST reference reached
+
+================================================================================================================
+AVERAGE CPU TIME AND TULS VS NUMBER OF TARGETS
+================================================================================================================
+  Targets    GridAlgorithm              Avg CPU(s)       Avg TULS        CPU SD       TULS SD    Runs
+----------------------------------------------------------------------------------------------------------------
+        4     2x2PECA-MST                   2.5562   0.1703253459        0.7849  0.0346367204       5
+        4     2x2HPECA-MST                  6.2125   0.1831702483        2.5216  0.0342779661       5
+        4     2x2TE-PECA-MST               10.6031   0.2078335393        1.5626  0.0103885116       5
+        4     2x2PECA-MST-GA               52.8281   0.2078335393        9.0631  0.0103885116       5
+        9     3x3PECA-MST                   1.7188   0.1189653581        1.1022  0.0782706273       5
+        9     3x3HPECA-MST                  4.4813   0.1346260347        1.9537  0.0827911736       5
+        9     3x3TE-PECA-MST               19.8906   0.2057103443        2.2710  0.0150217544       5
+        9     3x3PECA-MST-GA               95.3500   0.2057103443       15.4103  0.0150217544       5
+       16     4x4PECA-MST                   1.1062   0.1090202451        0.3785  0.0755681898       5
+       16     4x4HPECA-MST                  5.0781   0.1388632777        2.1814  0.0778016784       5
+       16     4x4TE-PECA-MST               35.6437   0.2034536177        8.0297  0.0286969584       5
+       16     4x4PECA-MST-GA              103.5438   0.2034536177       25.3228  0.0286969584       5
+       25     5x5PECA-MST                   0.7969   0.1196411260        0.2677  0.0168105323       5
+       25     5x5HPECA-MST                  5.8312   0.1406368470        3.4732  0.0228852241       5
+       25     5x5TE-PECA-MST               50.6250   0.1821088347       15.0198  0.0318083066       5
+       25     5x5PECA-MST-GA               88.5438   0.1821088094       17.6390  0.0318083606       5
+       36     6x6PECA-MST                   0.2906   0.0603889532        0.2389  0.0615872284       5
+       36     6x6HPECA-MST                  6.3688   0.1692145588        3.5493  0.0182809579       5
+       36     6x6TE-PECA-MST               77.7969   0.2167337801       17.9203  0.0173468712       5
+       36     6x6PECA-MST-GA               94.4969   0.2167337801       18.6376  0.0173468712       5
+================================================================================================================
+
+Raw results     : cpu_time_vs_targets_fast3_raw.csv
+Summary results : cpu_time_vs_targets_fast3_summary.csv
+[Finished in 3375.95s]
