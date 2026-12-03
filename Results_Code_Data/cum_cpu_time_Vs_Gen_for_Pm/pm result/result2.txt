@@ -1,0 +1,87 @@
+
+==================================================================================
+FAST3 GA: IMPACT OF MUTATION PROBABILITY ON CONVERGENCE
+==================================================================================
+Network size       : 120
+Instances          : [1, 2, 3, 4, 5]
+Grid               : 6 x 6
+Lmax               : 400
+Population         : 20
+Max generations    : 40
+Crossover          : 0.8
+Mutation values    : [0.1, 0.3, 0.5, 0.7, 0.9]
+Patience           : 20
+TE tolerance       : 0.01
+Timing             : time.process_time()
+==================================================================================
+
+##################################################################################                                                    
+INSTANCE = 1                                                       
+##################################################################################                                                    
+Actual non-sink targets = 36                                       
+Computing TE reference ... TULS=0.2163657212  CPU=65.2344s         
+  [1/25] p_mut=0.1 ... gens=8  CPU=278.5156s  TULS=0.2163657212  gap=0.000%  stop=TE-PECA-MST reference reached                       
+  [2/25] p_mut=0.3 ... gens=2  CPU=171.5781s  TULS=0.2163652971  gap=0.000%  stop=TE-PECA-MST reference reached                       
+  [3/25] p_mut=0.5 ... gens=2  CPU=180.3281s  TULS=0.2163652971  gap=0.000%  stop=TE-PECA-MST reference reached                       
+  [4/25] p_mut=0.7 ... gens=2  CPU=196.5000s  TULS=0.2163652971  gap=0.000%  stop=TE-PECA-MST reference reached                       
+  [5/25] p_mut=0.9 ... gens=2  CPU=180.7188s  TULS=0.2163652971  gap=0.000%  stop=TE-PECA-MST reference reached                       
+                                                                   
+##################################################################################
+INSTANCE = 2
+##################################################################################
+Actual non-sink targets = 35
+Computing TE reference ... TULS=0.2016806662  CPU=108.5781s
+  [6/25] p_mut=0.1 ... gens=1  CPU=67.7031s  TULS=0.2016806662  gap=0.000%  stop=TE-PECA-MST reference reached
+  [7/25] p_mut=0.3 ... gens=1  CPU=70.8438s  TULS=0.2016806662  gap=0.000%  stop=TE-PECA-MST reference reached
+  [8/25] p_mut=0.5 ... gens=1  CPU=64.7969s  TULS=0.2016806662  gap=0.000%  stop=TE-PECA-MST reference reached
+  [9/25] p_mut=0.7 ... gens=1  CPU=65.2969s  TULS=0.2016806662  gap=0.000%  stop=TE-PECA-MST reference reached
+  [10/25] p_mut=0.9 ... gens=1  CPU=66.6875s  TULS=0.2016806662  gap=0.000%  stop=TE-PECA-MST reference reached
+
+##################################################################################
+INSTANCE = 3
+##################################################################################
+Actual non-sink targets = 36
+Computing TE reference ... TULS=0.2184655354  CPU=121.3594s
+  [11/25] p_mut=0.1 ... gens=1  CPU=85.2812s  TULS=0.2184655354  gap=0.000%  stop=TE-PECA-MST reference reached
+  [12/25] p_mut=0.3 ... gens=1  CPU=80.3594s  TULS=0.2184655354  gap=0.000%  stop=TE-PECA-MST reference reached
+  [13/25] p_mut=0.5 ... gens=1  CPU=85.2188s  TULS=0.2184655354  gap=0.000%  stop=TE-PECA-MST reference reached
+  [14/25] p_mut=0.7 ... gens=1  CPU=77.0781s  TULS=0.2184655354  gap=0.000%  stop=TE-PECA-MST reference reached
+  [15/25] p_mut=0.9 ... gens=1  CPU=79.1875s  TULS=0.2184655354  gap=0.000%  stop=TE-PECA-MST reference reached
+
+##################################################################################
+INSTANCE = 4
+##################################################################################
+Actual non-sink targets = 36
+Computing TE reference ... TULS=0.2246660995  CPU=103.4531s
+  [16/25] p_mut=0.1 ... gens=1  CPU=70.5938s  TULS=0.2246660995  gap=0.000%  stop=TE-PECA-MST reference reached
+  [17/25] p_mut=0.3 ... gens=1  CPU=69.0469s  TULS=0.2246660995  gap=0.000%  stop=TE-PECA-MST reference reached
+  [18/25] p_mut=0.5 ... gens=1  CPU=77.6719s  TULS=0.2246660995  gap=0.000%  stop=TE-PECA-MST reference reached
+  [19/25] p_mut=0.7 ... gens=1  CPU=77.0156s  TULS=0.2246660995  gap=0.000%  stop=TE-PECA-MST reference reached
+  [20/25] p_mut=0.9 ... gens=1  CPU=71.6562s  TULS=0.2246660995  gap=0.000%  stop=TE-PECA-MST reference reached
+
+##################################################################################
+INSTANCE = 5
+##################################################################################
+Actual non-sink targets = 36
+Computing TE reference ... TULS=0.1895600695  CPU=180.0469s
+  [21/25] p_mut=0.1 ... gens=1  CPU=100.1875s  TULS=0.1877016393  gap=0.980%  stop=TE-PECA-MST reference reached
+  [22/25] p_mut=0.3 ... gens=1  CPU=98.3594s  TULS=0.1877016393  gap=0.980%  stop=TE-PECA-MST reference reached
+  [23/25] p_mut=0.5 ... gens=1  CPU=97.6250s  TULS=0.1877016393  gap=0.980%  stop=TE-PECA-MST reference reached
+  [24/25] p_mut=0.7 ... gens=1  CPU=103.5781s  TULS=0.1877016393  gap=0.980%  stop=TE-PECA-MST reference reached
+  [25/25] p_mut=0.9 ... gens=1  CPU=98.7500s  TULS=0.1877016393  gap=0.980%  stop=TE-PECA-MST reference reached
+
+====================================================================================================================
+MUTATION PROBABILITY: GA CONVERGENCE SUMMARY
+====================================================================================================================
+  p_mut    Avg Gen    Gen SD    Avg CPU(s)      CPU SD      Avg TULS   Avg Gap %   TE Hits   Hit Rate
+--------------------------------------------------------------------------------------------------------------------
+    0.1       2.40      3.13      120.4562     89.3029    0.20977593       0.196         5     100.0%
+    0.3       1.20      0.45       98.0375     42.7224    0.20977585       0.196         5     100.0%
+    0.5       1.20      0.45      101.1281     45.8481    0.20977585       0.196         5     100.0%
+    0.7       1.20      0.45      103.8937     53.6359    0.20977585       0.196         5     100.0%
+    0.9       1.20      0.45       99.4000     47.0679    0.20977585       0.196         5     100.0%
+====================================================================================================================
+
+Raw CSV     : mutation_convergence_fast3_n120_raw.csv
+Summary CSV : mutation_convergence_fast3_n120_summary.csv
+[Finished in 3263.41s]

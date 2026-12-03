@@ -1,0 +1,2 @@
+network_size,instance,grid_size,actual_targets,Lmax,p_mut,generations,cpu_time_s,tuls,target,length,random_seed,ga_generations_executed,ga_unique_evaluations,ga_cache_hits,ga_stop_reason
+100,1,4,16,400,0.1,1,32.84375,0.23004486332833016,35,396.75,43,1,40,0,Maximum generations reached
