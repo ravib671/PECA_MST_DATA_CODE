@@ -1,0 +1,245 @@
+
+======================================================================                                                                
+INSTANCE 1 | N=150                                                 
+======================================================================                                                                
+Number of targets = 25                                             
+                                                                   
+Instance=1  Lmax=600                                               
+  PECA-MST       TULS=0.2259171693  time=19.33s                    
+  HPECA-MST      TULS=0.2724163786  time=131.97s                   
+  TE-PECA-MST    TULS=0.2828902937  time=351.78s                   
+  PECA-MST-GA    TULS=0.2828902937  time=575.55s                   
+                                                                   
+Instance=1  Lmax=500                                               
+  PECA-MST       TULS=0.1586541882  time=9.07s                     
+  HPECA-MST      TULS=0.2247933711  time=87.09s                    
+  TE-PECA-MST    TULS=0.2434171072  time=251.79s                   
+  PECA-MST-GA    TULS=0.2434171072  time=423.17s                   
+                                                                   
+Instance=1  Lmax=400                                               
+  PECA-MST       TULS=0.0595011538  time=1.13s                     
+  HPECA-MST      TULS=0.1571066839  time=22.45s                    
+  TE-PECA-MST    TULS=0.1571066839  time=124.88s                   
+  PECA-MST-GA    TULS=0.1571066839  time=223.41s
+
+Instance=1  Lmax=300
+  PECA-MST       TULS=0.0000000003  time=0.16s
+  HPECA-MST      TULS=0.0562067137  time=10.63s
+  TE-PECA-MST    TULS=0.0727237008  time=38.80s
+  PECA-MST-GA    TULS=0.0727237008  time=111.08s
+
+Instance=1  Lmax=200
+  PECA-MST       TULS=0.0002618051  time=0.27s
+  HPECA-MST      TULS=0.0297476298  time=5.26s
+  TE-PECA-MST    TULS=0.0297476298  time=5.15s
+  PECA-MST-GA    TULS=0.0297476298  time=27.18s
+
+Instance=1  Lmax=100
+  PECA-MST       TULS=0.0000000000  time=0.03s
+  HPECA-MST      TULS=0.0000000000  time=0.12s
+  TE-PECA-MST    TULS=0.0000000000  time=0.14s
+  PECA-MST-GA    TULS=0.0000000000  time=1.73s
+
+======================================================================
+INSTANCE 2 | N=150
+======================================================================
+Number of targets = 25
+
+Instance=2  Lmax=600
+  PECA-MST       TULS=0.2348746671  time=24.73s
+  HPECA-MST      TULS=0.2482717437  time=81.10s
+  TE-PECA-MST    TULS=0.2818507221  time=302.31s
+  PECA-MST-GA    TULS=0.2817946371  time=447.18s
+
+Instance=2  Lmax=500
+  PECA-MST       TULS=0.1594466691  time=4.68s
+  HPECA-MST      TULS=0.1992886109  time=36.69s
+  TE-PECA-MST    TULS=0.2348286340  time=191.50s
+  PECA-MST-GA    TULS=0.2348286340  time=314.58s
+
+Instance=2  Lmax=400
+  PECA-MST       TULS=0.1395018867  time=3.22s
+  HPECA-MST      TULS=0.1395018867  time=6.54s
+  TE-PECA-MST    TULS=0.1793593893  time=92.51s
+  PECA-MST-GA    TULS=0.1793593893  time=430.31s
+
+Instance=2  Lmax=300
+  PECA-MST       TULS=0.0006039024  time=0.10s
+  HPECA-MST      TULS=0.0011525611  time=8.16s
+  TE-PECA-MST    TULS=0.0014915497  time=26.50s
+  PECA-MST-GA    TULS=0.0014915497  time=71.57s
+
+Instance=2  Lmax=200
+  PECA-MST       TULS=0.0006710678  time=0.22s
+  HPECA-MST      TULS=0.0006711342  time=4.27s
+  TE-PECA-MST    TULS=0.0006711342  time=3.74s
+  PECA-MST-GA    TULS=0.0006711342  time=23.72s
+
+Instance=2  Lmax=100
+  PECA-MST       TULS=0.0000000000  time=0.03s
+  HPECA-MST      TULS=0.0000000000  time=0.03s
+  TE-PECA-MST    TULS=0.0000000000  time=0.02s
+  PECA-MST-GA    TULS=0.0000000000  time=0.84s
+
+======================================================================
+INSTANCE 3 | N=150
+======================================================================
+Number of targets = 25
+
+Instance=3  Lmax=600
+  PECA-MST       TULS=0.2302487554  time=6.77s
+  HPECA-MST      TULS=0.2434060729  time=48.39s
+  TE-PECA-MST    TULS=0.2723902010  time=181.49s
+  PECA-MST-GA    TULS=0.2723902010  time=294.65s
+
+Instance=3  Lmax=500
+  PECA-MST       TULS=0.1513064747  time=2.36s
+  HPECA-MST      TULS=0.1860227567  time=28.53s
+  TE-PECA-MST    TULS=0.2213901032  time=124.58s
+  PECA-MST-GA    TULS=0.2213901032  time=195.81s
+
+Instance=3  Lmax=400
+  PECA-MST       TULS=0.1328861601  time=1.44s
+  HPECA-MST      TULS=0.1381355764  time=4.39s
+  TE-PECA-MST    TULS=0.1710421053  time=57.13s
+  PECA-MST-GA    TULS=0.1710421053  time=101.57s
+
+Instance=3  Lmax=300
+  PECA-MST       TULS=0.0006577885  time=0.07s
+  HPECA-MST      TULS=0.1262296053  time=2.82s
+  TE-PECA-MST    TULS=0.1262296053  time=14.33s
+  PECA-MST-GA    TULS=0.1262296053  time=43.87s
+
+Instance=3  Lmax=200
+  PECA-MST       TULS=0.0000000000  time=0.02s
+  HPECA-MST      TULS=0.0013025507  time=1.55s
+  TE-PECA-MST    TULS=0.0013025507  time=1.50s
+  PECA-MST-GA    TULS=0.0013025507  time=8.81s
+
+Instance=3  Lmax=100
+  PECA-MST       TULS=0.0000000000  time=0.02s
+  HPECA-MST      TULS=0.0000000000  time=0.02s
+  TE-PECA-MST    TULS=0.0000000000  time=0.02s
+  PECA-MST-GA    TULS=0.0000000000  time=0.62s
+
+======================================================================
+INSTANCE 4 | N=150
+======================================================================
+Number of targets = 25
+
+Instance=4  Lmax=600
+  PECA-MST       TULS=0.2684560914  time=11.06s
+  HPECA-MST      TULS=0.2751675046  time=68.01s
+  TE-PECA-MST    TULS=0.2953017035  time=244.50s
+  PECA-MST-GA    TULS=0.2923489935  time=395.75s
+
+Instance=4  Lmax=500
+  PECA-MST       TULS=0.1879192640  time=5.51s
+  HPECA-MST      TULS=0.2325503381  time=41.04s
+  TE-PECA-MST    TULS=0.2524832191  time=181.62s
+  PECA-MST-GA    TULS=0.2524832191  time=306.08s
+
+Instance=4  Lmax=400
+  PECA-MST       TULS=0.0000001175  time=2.99s
+  HPECA-MST      TULS=0.1543620997  time=10.10s
+  TE-PECA-MST    TULS=0.1727514949  time=98.73s
+  PECA-MST-GA    TULS=0.1727514949  time=320.24s
+
+Instance=4  Lmax=300
+  PECA-MST       TULS=0.1129529005  time=1.13s
+  HPECA-MST      TULS=0.1195971899  time=12.32s
+  TE-PECA-MST    TULS=0.1195971899  time=37.81s
+  PECA-MST-GA    TULS=0.1195971899  time=91.53s
+
+Instance=4  Lmax=200
+  PECA-MST       TULS=0.0000000000  time=0.10s
+  HPECA-MST      TULS=0.0000000000  time=1.62s
+  TE-PECA-MST    TULS=0.0000000000  time=1.53s
+  PECA-MST-GA    TULS=0.0000000000  time=7.87s
+
+Instance=4  Lmax=100
+  PECA-MST       TULS=0.0000000000  time=0.06s
+  HPECA-MST      TULS=0.0000000000  time=0.13s
+  TE-PECA-MST    TULS=0.0000000000  time=0.13s
+  PECA-MST-GA    TULS=0.0000000000  time=1.76s
+
+======================================================================
+INSTANCE 5 | N=150
+======================================================================
+Number of targets = 25
+
+Instance=5  Lmax=600
+  PECA-MST       TULS=0.2259502367  time=17.18s
+  HPECA-MST      TULS=0.2619663797  time=93.08s
+  TE-PECA-MST    TULS=0.2982491700  time=286.13s
+  PECA-MST-GA    TULS=0.2982491700  time=1480.50s
+
+Instance=5  Lmax=500
+  PECA-MST       TULS=0.1842613306  time=7.53s
+  HPECA-MST      TULS=0.2215418931  time=70.18s
+  TE-PECA-MST    TULS=0.2476174065  time=216.94s
+  PECA-MST-GA    TULS=0.2463796265  time=379.88s
+
+Instance=5  Lmax=400
+  PECA-MST       TULS=0.1184478453  time=1.98s
+  HPECA-MST      TULS=0.1461959247  time=19.89s
+  TE-PECA-MST    TULS=0.2020036728  time=111.42s
+  PECA-MST-GA    TULS=0.2020036727  time=192.59s
+
+Instance=5  Lmax=300
+  PECA-MST       TULS=0.0001935231  time=0.17s
+  HPECA-MST      TULS=0.1102169254  time=4.58s
+  TE-PECA-MST    TULS=0.1361570936  time=31.18s
+  PECA-MST-GA    TULS=0.1361570936  time=70.09s
+
+Instance=5  Lmax=200
+  PECA-MST       TULS=0.0583501079  time=0.34s
+  HPECA-MST      TULS=0.0912229035  time=5.42s
+  TE-PECA-MST    TULS=0.0912229035  time=5.34s
+  PECA-MST-GA    TULS=0.0912229035  time=33.67s
+
+Instance=5  Lmax=100
+  PECA-MST       TULS=0.0000000000  time=0.12s
+  HPECA-MST      TULS=0.0000012902  time=0.27s
+  TE-PECA-MST    TULS=0.0000012902  time=0.43s
+  PECA-MST-GA    TULS=0.0000012902  time=2.95s
+
+===========================================================================
+AVERAGE TULS VS Lmax
+===========================================================================
+
+Lmax = 600
+  PECA-MST        0.2370893840 (std=0.0179197411)
+  HPECA-MST       0.2602456159 (std=0.0141482780)
+  TE-PECA-MST     0.2861364181 (std=0.0105899034)
+  PECA-MST-GA     0.2855346590 (std=0.0100231127)
+
+Lmax = 500
+  PECA-MST        0.1683175853 (std=0.0165822277)
+  HPECA-MST       0.2128393940 (std=0.0194287682)
+  TE-PECA-MST     0.2399472940 (std=0.0122330460)
+  PECA-MST-GA     0.2396997380 (std=0.0120501817)
+
+Lmax = 400
+  PECA-MST        0.0900674327 (std=0.0594328932)
+  HPECA-MST       0.1470604343 (std=0.0085406902)
+  TE-PECA-MST     0.1764526692 (std=0.0164205880)
+  PECA-MST-GA     0.1764526692 (std=0.0164205880)
+
+Lmax = 300
+  PECA-MST        0.0228816230 (std=0.0503521331)
+  HPECA-MST       0.0826805991 (std=0.0533040511)
+  TE-PECA-MST     0.0912398279 (std=0.0557754105)
+  PECA-MST-GA     0.0912398279 (std=0.0557754105)
+
+Lmax = 200
+  PECA-MST        0.0118565962 (std=0.0259921123)
+  HPECA-MST       0.0245888437 (std=0.0393243897)
+  TE-PECA-MST     0.0245888437 (std=0.0393243897)
+  PECA-MST-GA     0.0245888437 (std=0.0393243897)
+
+Lmax = 100
+  PECA-MST        0.0000000000 (std=0.0000000000)
+  HPECA-MST       0.0000002580 (std=0.0000005770)
+  TE-PECA-MST     0.0000002580 (std=0.0000005770)
+  PECA-MST-GA     0.0000002580 (std=0.0000005770)
