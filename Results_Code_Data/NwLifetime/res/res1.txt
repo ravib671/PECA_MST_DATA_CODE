@@ -1,0 +1,38 @@
+============================================================================================================================================
+NETWORK LIFETIME - ALL FAST3 ALGORITHMS
+============================================================================================================================================
+     NAlgorithm            Avg FND     FND SD    Gain %      Total E   Max Node E   Energy SD  Max GW Load      Jain   Avg Dist       --------------------------------------------------------------------------------------------------------------------------------------------
+   100PECA-MST               60.40       1.27      0.00     0.093515     0.008281    0.001690        21.20    0.9974      54.28          100HPECA-MST              55.87       4.74     -7.51     0.093754     0.009001    0.001677        23.00    0.9901      54.09          100TE-PECA-MST            54.90       4.69     -9.11     0.097329     0.009161    0.001686        23.40    0.9862      57.61          100PECA-MST-GA            55.28       4.59     -8.48     0.098504     0.009096    0.001697        23.00    0.9894      58.57          150PECA-MST               39.53       2.18      0.00     0.146385     0.012681    0.002141        32.20    0.9950      55.61          150HPECA-MST              36.11       1.97     -8.65     0.147449     0.013881    0.002165        35.20    0.9847      56.67          150TE-PECA-MST            36.91       2.42     -6.61     0.166202     0.013593    0.002193        34.00    0.9898      65.61          150PECA-MST-GA            37.54       1.50     -5.03     0.163826     0.013337    0.002183        33.60    0.9896      64.02          200PECA-MST               27.69       2.64      0.00     0.192610     0.018202    0.002488        46.00    0.9887      53.43          200HPECA-MST              28.72       2.01      3.71     0.210529     0.017482    0.002498        44.20    0.9944      60.88          200TE-PECA-MST            28.42       0.78      2.62     0.216520     0.017607    0.002529        43.20    0.9968      63.25          200PECA-MST-GA            28.42       0.78      2.62     0.216520     0.017607    0.002529        43.20    0.9968      63.25          250PECA-MST               22.13       2.09      0.00     0.244370     0.022762    0.002806        57.40    0.9885      54.45          250HPECA-MST              22.00       1.76     -0.58     0.257575     0.022842    0.002816        57.60    0.9908      58.05          250TE-PECA-MST            22.29       1.54      0.70     0.273287     0.022522    0.002840        56.80    0.9904      61.81          250PECA-MST-GA            22.29       1.54      0.70     0.273287     0.022522    0.002840        56.80    0.9904      61.81       ============================================================================================================================================
+
+
+
+================================================================================================================
+COMPACT NETWORK-LIFETIME TABLE
+================================================================================================================
+     NAlgorithm              FND       SD      Max Node E       Total E    Avg Dist
+----------------------------------------------------------------------------------------------------------------
+   100PECA-MST             60.40     1.27        0.008281      0.093515       54.28
+   100HPECA-MST            55.87     4.74        0.009001      0.093754       54.09
+   100TE-PECA-MST          54.90     4.69        0.009161      0.097329       57.61
+   100PECA-MST-GA          55.28     4.59        0.009096      0.098504       58.57
+   150PECA-MST             39.53     2.18        0.012681      0.146385       55.61
+   150HPECA-MST            36.11     1.97        0.013881      0.147449       56.67
+   150TE-PECA-MST          36.91     2.42        0.013593      0.166202       65.61
+   150PECA-MST-GA          37.54     1.50        0.013337      0.163826       64.02
+   200PECA-MST             27.69     2.64        0.018202      0.192610       53.43
+   200HPECA-MST            28.72     2.01        0.017482      0.210529       60.88
+   200TE-PECA-MST          28.42     0.78        0.017607      0.216520       63.25
+   200PECA-MST-GA          28.42     0.78        0.017607      0.216520       63.25
+   250PECA-MST             22.13     2.09        0.022762      0.244370       54.45
+   250HPECA-MST            22.00     1.76        0.022842      0.257575       58.05
+   250TE-PECA-MST          22.29     1.54        0.022522      0.273287       61.81
+   250PECA-MST-GA          22.29     1.54        0.022522      0.273287       61.81
+================================================================================================================
+
+Figure saved as: network_lifetime_fnd_vs_network_size.png
+Compact table saved as: network_lifetime_compact_table.csv
+
+
+Network lifetime decreases with increasing network size because a fixed set of five gateways must serve an increasing number of sensor nodes, resulting in greater forwarding and gateway energy expenditure. PECA-MST achieves the highest lifetime for smaller networks (\(N=100\) and \(N=150\)), primarily because its resulting gateway configuration requires shorter sensor-to-gateway routes and lower total energy consumption. For larger networks, HPECA-MST, TE-PECA-MST, and PECA-MST-GA become comparable to or slightly outperform PECA-MST. These observations indicate that maximizing tour utility does not necessarily maximize network lifetime; rather, lifetime depends strongly on the spatial distribution of selected gateways, routing distance, and the maximum per-node forwarding burden.
+
+The number of gateways was fixed at \(K=5\) across all network sizes to isolate the influence of network density and routing strategy. Since the deployment area was kept constant, increasing the number of nodes corresponds to increasing network density rather than enlarging the sensing region.
